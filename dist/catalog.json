@@ -18,6 +18,30 @@
     "demo": true
   },
   {
+    "id": "basin-3",
+    "family": "Lavamanë",
+    "name": "Lavaman me efekt guri",
+    "description": "Lavaman mbi banak me sipërfaqe që imiton gurin natyral",
+    "photo": "assets/showroom-detail-03.webp",
+    "price": null
+  },
+  {
+    "id": "basin-4",
+    "family": "Lavamanë",
+    "name": "Lavaman i zi mbi banak",
+    "description": "Lavaman në ngjyrë të zezë për banja me ton të errët",
+    "photo": "assets/llaha-showroom-23.webp",
+    "price": null
+  },
+  {
+    "id": "basin-5",
+    "family": "Lavamanë",
+    "name": "Lavaman me rubinet të lartë",
+    "description": "Lavaman i rrumbullakët me rubinet të lartë kromi",
+    "photo": "assets/showroom-detail-05.webp",
+    "price": null
+  },
+  {
     "id": "faucet-1",
     "family": "Rubineta",
     "name": "Rubinet me dorezë të hapur",
@@ -34,6 +58,70 @@
     "photo": "assets/showroom-faucet-02.webp",
     "price": 4500,
     "demo": true
+  },
+  {
+    "id": "faucet-3",
+    "family": "Rubineta",
+    "name": "Rubinet me dorezë të gjerë",
+    "description": "Rubinet lavamani me dorezë të gjerë dhe finiturë kromi",
+    "photo": "assets/showroom-faucet-03.webp",
+    "price": null
+  },
+  {
+    "id": "faucet-4",
+    "family": "Rubineta",
+    "name": "Rubinet kromi për bide",
+    "description": "Rubinet bideje me grykë të shkurtër në krom",
+    "photo": "assets/showroom-faucet-04.webp",
+    "price": null
+  },
+  {
+    "id": "faucet-5",
+    "family": "Rubineta",
+    "name": "Rubinet lavamani në krom",
+    "description": "Rubinet me linja të pastra për lavaman",
+    "photo": "assets/showroom-faucet-05.webp",
+    "price": null
+  },
+  {
+    "id": "faucet-6",
+    "family": "Rubineta",
+    "name": "Rubinet me finiturë të lustruar",
+    "description": "Rubinet me sipërfaqe të lustruar dhe dorezë të sheshtë",
+    "photo": "assets/showroom-faucet-06.webp",
+    "price": null
+  },
+  {
+    "id": "faucet-7",
+    "family": "Rubineta",
+    "name": "Rubinet i zi dhe krom",
+    "description": "Rubinet me trup të zi dhe detaje kromi",
+    "photo": "assets/showroom-faucet-07.webp",
+    "price": null
+  },
+  {
+    "id": "faucet-8",
+    "family": "Rubineta",
+    "name": "Rubinet i bardhë me krom",
+    "description": "Rubinet lavamani i bardhë me grykë kromi",
+    "photo": "assets/showroom-faucet-08.webp",
+    "price": null
+  },
+  {
+    "id": "faucet-9",
+    "family": "Rubineta",
+    "name": "Rubinet i bardhë për bide",
+    "description": "Rubinet bideje i bardhë me detaje kromi",
+    "photo": "assets/showroom-faucet-09.webp",
+    "price": null
+  },
+  {
+    "id": "faucet-10",
+    "family": "Rubineta",
+    "name": "Rubineta të harkuar",
+    "description": "Rubineta me grykë të lartë të harkuar për lavaman dhe lavapjatë",
+    "photo": "assets/showroom-detail-04.webp",
+    "price": null
   },
   {
     "id": "shower-1",
@@ -54,6 +142,30 @@
     "demo": true
   },
   {
+    "id": "shower-3",
+    "family": "Dushe",
+    "name": "Kolonë dushi",
+    "description": "Kolonë dushi me kokë të sipërme dhe dush dore",
+    "photo": "assets/showroom-detail-08.webp",
+    "price": null
+  },
+  {
+    "id": "shower-4",
+    "family": "Dushe",
+    "name": "Kolonë me dush dore",
+    "description": "Kolona dushi në të zezë dhe krom me dush dore",
+    "photo": "assets/showroom-detail-09.webp",
+    "price": null
+  },
+  {
+    "id": "shower-5",
+    "family": "Dushe",
+    "name": "Dushe në krom dhe ar",
+    "description": "Kolona dushi me finiturë kromi dhe ngjyrë ari",
+    "photo": "assets/showroom-detail-10.webp",
+    "price": null
+  },
+  {
     "id": "cabin-1",
     "family": "Kabina dushi",
     "name": "Kabinë me profile të zeza",
@@ -70,6 +182,88 @@
     "photo": "assets/showroom-cabin-02.webp",
     "price": 24500,
     "demo": true
+  },
+  {
+    "id": "cabin-3",
+    "family": "Kabina dushi",
+    "name": "Kabinë me xham transparent",
+    "description": "Kabinë dushi me xham transparent dhe profile kromi",
+    "photo": "assets/showroom-cabin-03.webp",
+    "price": null
+  },
+  {
+    "id": "sanitary-1",
+    "family": "WC dhe bide",
+    "name": "WC dhe bide në ekspozitë",
+    "description": "Rresht WC-sh dhe bidesh të varura nën panele shkarkimi",
+    "photo": "assets/showroom-sanitary-01.webp",
+    "price": 10900,
+    "demo": true
+  },
+  {
+    "id": "sanitary-2",
+    "family": "WC dhe bide",
+    "name": "Set me forma këndore",
+    "description": "WC dhe bide të bardha me forma këndore në mur të errët",
+    "photo": "assets/showroom-sanitary-02.webp",
+    "price": 14900,
+    "demo": true
+  },
+  {
+    "id": "sanitary-3",
+    "family": "WC dhe bide",
+    "name": "WC dhe bide të rrumbullakosura",
+    "description": "Set i varur me forma të buta",
+    "photo": "assets/showroom-sanitary-03.webp",
+    "price": null
+  },
+  {
+    "id": "sanitary-4",
+    "family": "WC dhe bide",
+    "name": "WC me komandë anësore",
+    "description": "WC e varur me komandë në anë",
+    "photo": "assets/showroom-sanitary-04.webp",
+    "price": null
+  },
+  {
+    "id": "sanitary-5",
+    "family": "WC dhe bide",
+    "name": "Set i bardhë me rubinet kromi",
+    "description": "WC dhe bide të bardha me rubinet kromi",
+    "photo": "assets/showroom-sanitary-05.webp",
+    "price": null
+  },
+  {
+    "id": "sanitary-6",
+    "family": "WC dhe bide",
+    "name": "Set pranë murit me efekt mermeri",
+    "description": "WC dhe bide të varura në mur me efekt mermeri",
+    "photo": "assets/showroom-sanitary-06.webp",
+    "price": null
+  },
+  {
+    "id": "sanitary-7",
+    "family": "WC dhe bide",
+    "name": "Set sanitar nga afër",
+    "description": "WC dhe bide me kapak të ngadaltë",
+    "photo": "assets/showroom-sanitary-07.webp",
+    "price": null
+  },
+  {
+    "id": "sanitary-8",
+    "family": "WC dhe bide",
+    "name": "WC dhe bide në mur gri",
+    "description": "Set i varur i bardhë mbi mur gri",
+    "photo": "assets/showroom-sanitary-08.webp",
+    "price": null
+  },
+  {
+    "id": "sanitary-9",
+    "family": "WC dhe bide",
+    "name": "Set me rubinet të zi",
+    "description": "WC dhe bide të bardha me rubinet të zi",
+    "photo": "assets/showroom-sanitary-09.webp",
+    "price": null
   },
   {
     "id": "accessory-1",
@@ -90,21 +284,175 @@
     "demo": true
   },
   {
-    "id": "sanitary-1",
-    "family": "WC dhe bide",
-    "name": "WC dhe bide në ekspozitë",
-    "description": "Rresht WC-sh dhe bidesh të varura nën panele shkarkimi",
-    "photo": "assets/showroom-sanitary-01.webp",
-    "price": 10900,
-    "demo": true
+    "id": "accessory-3",
+    "family": "Aksesorë banje",
+    "name": "Rafte dhe shporta dushi",
+    "description": "Rafte dhe shporta metalike për dush",
+    "photo": "assets/showroom-accessory-03.webp",
+    "price": null
   },
   {
-    "id": "sanitary-2",
-    "family": "WC dhe bide",
+    "id": "accessory-4",
+    "family": "Aksesorë banje",
     "name": "Set me forma këndore",
-    "description": "WC dhe bide të bardha me forma këndore në mur të errët",
-    "photo": "assets/showroom-sanitary-02.webp",
-    "price": 14900,
-    "demo": true
+    "description": "Mbajtëse dhe varëse me forma këndore",
+    "photo": "assets/showroom-accessory-04.webp",
+    "price": null
+  },
+  {
+    "id": "accessory-5",
+    "family": "Aksesorë banje",
+    "name": "Mbajtëse dhe varëse muri",
+    "description": "Mbajtëse peshqiri, varëse dhe mbajtëse letre",
+    "photo": "assets/showroom-accessory-05.webp",
+    "price": null
+  },
+  {
+    "id": "accessory-6",
+    "family": "Aksesorë banje",
+    "name": "Set me baza katrore",
+    "description": "Aksesorë muri me baza katrore",
+    "photo": "assets/showroom-accessory-06.webp",
+    "price": null
+  },
+  {
+    "id": "accessory-7",
+    "family": "Aksesorë banje",
+    "name": "Set me finiturë të lustruar",
+    "description": "Aksesorë banje me sipërfaqe të lustruar",
+    "photo": "assets/showroom-accessory-07.webp",
+    "price": null
+  },
+  {
+    "id": "pump-1",
+    "family": "Pompa uji",
+    "name": "Kontrollues presioni",
+    "description": "Kontrollues elektronik që ndez dhe fik pompën sipas presionit",
+    "photo": "assets/showroom-pump-01.webp",
+    "price": null
+  },
+  {
+    "id": "pump-2",
+    "family": "Pompa uji",
+    "name": "Qarkullues për ngrohje",
+    "description": "Pompa qarkulluese për sisteme ngrohjeje",
+    "photo": "assets/showroom-pump-02.webp",
+    "price": null
+  },
+  {
+    "id": "pump-3",
+    "family": "Pompa uji",
+    "name": "Pompa sipërfaqësore",
+    "description": "Pompa uji për furnizim shtëpie dhe oborri",
+    "photo": "assets/showroom-pump-03.webp",
+    "price": null
+  },
+  {
+    "id": "pump-4",
+    "family": "Pompa uji",
+    "name": "Pompa zhytëse",
+    "description": "Pompa zhytëse për puse dhe depozita",
+    "photo": "assets/showroom-pump-04.webp",
+    "price": null
+  },
+  {
+    "id": "pump-5",
+    "family": "Pompa uji",
+    "name": "Pompa periferike",
+    "description": "Pompa kompakte për presion në rrjetin e shtëpisë",
+    "photo": "assets/showroom-pump-05.webp",
+    "price": null
+  },
+  {
+    "id": "pump-6",
+    "family": "Pompa uji",
+    "name": "Pompa vertikale",
+    "description": "Pompa vertikale për presion të lartë",
+    "photo": "assets/llaha-showroom-21.webp",
+    "price": null
+  },
+  {
+    "id": "pump-7",
+    "family": "Pompa uji",
+    "name": "Pompa me enë presioni",
+    "description": "Grupe pompash me enë presioni",
+    "photo": "assets/llaha-showroom-22.webp",
+    "price": null,
+    "brand": "Pentax"
+  },
+  {
+    "id": "tank-1",
+    "family": "Depozita",
+    "name": "Depozita inoksi",
+    "description": "Depozita inoksi dhe enë presioni për ujë",
+    "photo": "assets/llaha-showroom-14.webp",
+    "price": null
+  },
+  {
+    "id": "tank-2",
+    "family": "Depozita",
+    "name": "Depozita metalike",
+    "description": "Depozita metalike në kapacitete të ndryshme",
+    "photo": "assets/llaha-showroom-12.webp",
+    "price": null
+  },
+  {
+    "id": "pipe-1",
+    "family": "Tuba dhe rakorderi",
+    "name": "Tuba në bobina",
+    "description": "Tuba fleksibël në bobina për instalime",
+    "photo": "assets/llaha-showroom-29.webp",
+    "price": null
+  },
+  {
+    "id": "pipe-2",
+    "family": "Tuba dhe rakorderi",
+    "name": "Tuba për kanalizime",
+    "description": "Tuba në madhësi të ndryshme për kanalizime",
+    "photo": "assets/llaha-showroom-15.webp",
+    "price": null
+  },
+  {
+    "id": "pipe-3",
+    "family": "Tuba dhe rakorderi",
+    "name": "Tuba dhe rakorderi Pestan",
+    "description": "Tuba dhe pjesë lidhëse për instalime uji",
+    "photo": "assets/llaha-showroom-13.webp",
+    "price": null,
+    "brand": "Pestan"
+  },
+  {
+    "id": "ac-1",
+    "family": "Klimatizim",
+    "name": "Kondicionerë muralë Hakson",
+    "description": "Kondicionerë muri për shtëpi dhe zyra",
+    "photo": "assets/llaha-showroom-06.webp",
+    "price": null,
+    "brand": "Hakson"
+  },
+  {
+    "id": "ac-2",
+    "family": "Klimatizim",
+    "name": "Kondicionerë muralë Bosch",
+    "description": "Kondicionerë muri Bosch në ekspozitë",
+    "photo": "assets/llaha-showroom-03.webp",
+    "price": null,
+    "brand": "Bosch"
+  },
+  {
+    "id": "ac-3",
+    "family": "Klimatizim",
+    "name": "Kondicionerë vertikalë",
+    "description": "Njësi kolonë për ambiente të mëdha",
+    "photo": "assets/llaha-showroom-05.webp",
+    "price": null
+  },
+  {
+    "id": "boiler-1",
+    "family": "Bojlerë",
+    "name": "Bojlerë elektrikë",
+    "description": "Bojlerë muri në kapacitete të ndryshme",
+    "photo": "assets/llaha-showroom-19.webp",
+    "price": null
   }
 ]

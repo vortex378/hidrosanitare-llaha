@@ -20,9 +20,10 @@ Open `http://localhost:4173`. Administrator sign-in is at `/login`, with usernam
 
 ## Included functionality
 
-- Responsive showroom frontend, photographic categories, gradient backgrounds and transitions.
-- Searchable catalogue with six sanitaryware categories.
-- Gallery containing user-supplied showroom and warehouse photography.
+- Storefront in the style of shop.sinani.al: transparent header, Kategoritë mega menu, hero slider with day/evening mode, category tiles, product rails, feature banners, set configurator, before/after comparison, projects, brands, gallery and showroom footer with map.
+- Catalogue with eleven families in three departments (Hidrosanitare, Hidraulike, Ngrohje dhe ftohje), filters and search.
+- Cart and saved items stored in the browser; orders and quote requests are sent to Llaha through WhatsApp.
+- Gallery of the user-supplied showroom and warehouse photography.
 - Administrator sign-in and sign-out.
 - Add a product with its name, category section, function, description and price in ALL.
 - Optional image upload from desktop or mobile, with browser-side preparation of larger photos.
@@ -48,11 +49,10 @@ Follow [INSTALIMI-SERVER.md](INSTALIMI-SERVER.md) for the Albanian installation 
 
 | Path | Contents |
 | --- | --- |
-| `dist/index.html` | Public page structure and gallery. |
-| `dist/styles.css` | Base styles and earlier layout rules. |
-| `dist/showroom.css` | Latest frontend overrides and RGBA transition. |
-| `dist/app.js` | Catalogue, filtering and product details. |
-| `dist/experience.js` | Dialogs, navigation, gallery and hero image transitions. |
+| `dist/index.html` | Storefront markup: header, mega menu, hero, sections, footer and dialogs. |
+| `dist/site.css` | Storefront design system (Shop Sinani–style layout, tokens and responsive rules). |
+| `dist/site.js` | Catalogue loading, filters, search (Ctrl K), cart, saved items, quote via WhatsApp, hero slider, configurator, gallery. |
+| `dist/catalog.json` | Demonstration catalogue (11 families). Items without `price` show «Kërko ofertë». |
 | `dist/admin-photo.js` | Browser-side photo preparation. |
 | `dist/assets/` | Photos, logo, icons and self-hosted fonts. |
 | `worker.mjs` | Shared request handlers for authentication and products. |
@@ -82,6 +82,10 @@ Read [AGENTS.md](AGENTS.md), then the source map above. The current working fron
 - Stored images are limited to 1.5 MB. Browser conversion depends on the image formats the browser can decode.
 - The older `products` declarations at the start of `dist/app.js` coexist with the current API-driven catalogue later in the file. The final `render` assignment is the active catalogue renderer.
 - The stylesheet intentionally retains earlier overrides. Check cascade order when changing the frontend.
+
+## Static preview on Vercel
+
+`vercel.json` serves `dist/` as a static site. On static hosting `/api/catalog` is unavailable, so the page falls back to `dist/catalog.json`; the admin panel needs the Node server.
 
 ## Optional Cloudflare demo
 

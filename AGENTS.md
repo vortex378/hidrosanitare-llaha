@@ -22,9 +22,9 @@ The deployed demonstration is separate from the self-hosted installation. Do not
 
 ## Design and content
 
-The site is in Albanian. Preserve the supplied transparent Llaha logo and real showroom photography. The user requested gradients, subtle transitions, grouped product sections and minimal unnecessary arrows or promotional slogans. Product categories are sanitaryware only. Warehouse photography is kept in a separate gallery group.
+The site is in Albanian. Preserve the supplied transparent Llaha logo and real showroom photography. The user requested gradients, subtle transitions, grouped product sections and minimal unnecessary arrows or promotional slogans. Product families cover sanitaryware, pumps, tanks, pipes, air conditioning and water heaters. Warehouse photography is kept in a separate gallery group.
 
-Fonts load from `dist/fonts.css`. Current overrides live in `dist/showroom.css` after `dist/styles.css`. Respect prefers-reduced-motion.
+Fonts load from `dist/fonts.css` (Inter and Cormorant Garamond, self-hosted). The storefront is `dist/index.html`, `dist/site.css` and `dist/site.js`, modelled on the layout of shop.sinani.al with Llaha's own logo, photos and copy. Respect prefers-reduced-motion. Admin families in `worker.mjs` must match the families in `site.js` (DEPTS).
 
 ## Scope and known gaps
 

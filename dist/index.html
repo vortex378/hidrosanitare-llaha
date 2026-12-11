@@ -2,289 +2,594 @@
 <html lang="sq">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="Hidrosanitare Llaha. Showroom dhe magazinë në Rrugën Thoma Kalefi, Elbasan. Pajisje hidrosanitare për banjë.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Hidrosanitare Llaha | Showroom në Elbasan</title>
-  <link rel="icon" href="/assets/llaha-icon.svg?v=2" type="image/svg+xml">
+  <meta name="description" content="Hidrosanitare Llaha në Elbasan: lavamanë, rubineta, dushe, kabina, WC dhe bide, pompa uji, depozita, tuba, kondicionerë dhe bojlerë. Kërkoni ofertë ose na vizitoni në showroom.">
+  <meta name="theme-color" content="#13252f">
+  <meta property="og:title" content="Hidrosanitare Llaha | Showroom në Elbasan">
+  <meta property="og:description" content="Pajisje sanitare, hidraulike, ngrohje dhe ftohje. Showroom dhe magazinë në Elbasan.">
+  <meta property="og:image" content="assets/llaha-showroom-17.webp">
+  <link rel="icon" href="assets/llaha-icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/llaha-showroom-17.webp" as="image">
   <link rel="stylesheet" href="fonts.css">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="showroom.css?v=blend-1">
-  <script src="app.js" defer></script>
-  <script src="experience.js" defer></script>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#katalogu">Kalo te katalogu</a>
-  <header class="header">
-    <div class="container header-inner">
-      <a class="brand" href="#" aria-label="Hidrosanitare Llaha, kreu"><img src="assets/llaha-logo-transparent.png" width="1032" height="471" alt="Llaha Hidrosanitare"></a>
-      <nav class="desktop-nav" aria-label="Navigimi kryesor">
-        <a href="#koleksionet">Kategoritë</a><a href="#katalogu">Produktet</a><a href="#galeria">Galeria</a><a href="#showroom">Showroom</a>
-      </nav>
-      <div class="header-actions">
-        <button class="icon-button search-trigger" aria-label="Kërko produkte"><svg aria-hidden="true"><use href="assets/icons.svg#search"></use></svg></button>
-        <button class="icon-button menu-toggle" aria-label="Hap menunë" aria-expanded="false" aria-controls="navigation"><svg aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg></button>
-      </div>
-    </div>
-  </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 8.5h13l-1 11.5h-11zM9 8.5V7a3 3 0 0 1 6 0v1.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 4.5v3M14.5 6h3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 6.5v11l9-5.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6.5v11M15 6.5v11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 4h3l1.5 4-2 1.3a11 11 0 0 0 5.7 5.7L16 13l4 1.5v3A2 2 0 0 1 18 19.5 15.5 15.5 0 0 1 4.5 6 2 2 0 0 1 6.5 4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24"><path d="m4 11 16-7-7 16-2-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 14 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16.8" cy="7.2" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4.5 19.5 5.6 16A8 8 0 1 1 8.4 18.6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 8.6c.3-.6.8-.6 1-.2l.7 1.6c.1.3 0 .6-.3.9l-.4.4c.6 1.2 1.5 2.1 2.7 2.7l.4-.4c.3-.3.6-.4.9-.3l1.6.7c.4.2.4.7-.2 1-.9.6-2 .7-3.1.1a8.6 8.6 0 0 1-3.6-3.6c-.6-1.1-.5-2.2.1-3.1Z" fill="currentColor"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 5h14v10H9.5L5 19z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 9.5h7M8.5 12h4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m6 12.5 4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="m9 7-4 5 4 5M15 7l4 5-4 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 
-  <main>
-    <section class="intro-stage" aria-labelledby="hero-title">
-      <div class="intro-layout">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="intro-copy">
-          <p class="location-line">Showroom në Elbasan</p>
-          <h1 id="hero-title">Hidrosanitare<span>Llaha</span></h1>
-          <p class="intro-description">Lavamanë, rubineta, dushe dhe pajisje sanitare. Shihni nga afër modelet dhe finiturat në showroom.</p>
-          <div class="intro-actions">
-            <a class="button button-dark" href="#katalogu">Shiko produktet</a>
-            <a class="text-link" href="#showroom">Vizito showroom-in</a>
-          </div>
-        </div>
-        <div class="hero-media" data-hero>
-          <a class="intro-photo" href="#galeria" aria-label="Shiko galerinë e showroom-it">
-            <img class="hero-frame is-current" src="assets/llaha-showroom-18.webp" width="960" height="1440" alt="Lavamanë dhe mobilie banjoje në showroom-in Llaha" fetchpriority="high">
-            <img class="hero-frame" data-src="assets/llaha-showroom-17.webp" alt="Rubineta kromi në ekspozitë" aria-hidden="true">
-            <img class="hero-frame" data-src="assets/llaha-showroom-23.webp" alt="Lavaman i zi në showroom" aria-hidden="true">
-          </a>
-          <div class="hero-caption">
-            <span class="hero-caption-label">Nga showroom-i</span>
-            <strong data-hero-caption aria-live="polite">Lavamanë në ekspozitë</strong>
-          </div>
-          <div class="hero-select" role="group" aria-label="Pamjet e showroom-it" hidden>
-            <button type="button" data-hero-slide="0" data-caption="Lavamanë në ekspozitë" aria-label="Pamja 1, lavamanë në ekspozitë" aria-pressed="true">01</button>
-            <button type="button" data-hero-slide="1" data-caption="Rubineta kromi" aria-label="Pamja 2, rubineta kromi" aria-pressed="false">02</button>
-            <button type="button" data-hero-slide="2" data-caption="Lavaman i zi" aria-label="Pamja 3, lavaman i zi" aria-pressed="false">03</button>
-          </div>
-        </div>
-      </div>
-      <div class="hero-transition" aria-hidden="true"></div>
-      <div class="container category-panel" id="koleksionet">
-          <div class="collections-heading"><div><p class="section-kicker">01 / Koleksionet</p><h2 id="collection-title">Për banjën tuaj</h2></div><p>Gjashtë kategori për të zgjedhur pajisjet dhe detajet e banjës.</p></div>
-          <div class="categories" aria-label="Kategoritë e produkteve">
-            <button class="category-card" type="button" data-category="Lavamanë"><img src="assets/llaha-showroom-23.webp" alt="" loading="lazy"><span class="collection-index" aria-hidden="true">01</span><strong>Lavamanë</strong></button>
-            <button class="category-card" type="button" data-category="Rubineta"><img src="assets/llaha-showroom-17.webp" alt="" loading="lazy"><span class="collection-index" aria-hidden="true">02</span><strong>Rubineta</strong></button>
-            <button class="category-card" type="button" data-category="Dushe"><img src="assets/showroom-detail-06.webp" alt="" loading="lazy"><span class="collection-index" aria-hidden="true">03</span><strong>Dushe</strong></button>
-            <button class="category-card" type="button" data-category="Kabina dushi"><img src="assets/showroom-cabin-01.webp" alt="" loading="lazy"><span class="collection-index" aria-hidden="true">04</span><strong>Kabina dushi</strong></button>
-            <button class="category-card" type="button" data-category="Aksesorë banje"><img src="assets/showroom-accessory-02.webp" alt="" loading="lazy"><span class="collection-index" aria-hidden="true">05</span><strong>Aksesorë banje</strong></button>
-            <button class="category-card" type="button" data-category="WC dhe bide"><img src="assets/showroom-sanitary-02.webp" alt="" loading="lazy"><span class="collection-index" aria-hidden="true">06</span><strong>WC dhe bide</strong></button>
-          </div>
-      </div>
-    </section>
+    <symbol id="c-basin" viewBox="0 0 40 40"><path d="M7 21h26a13 9 0 0 1-26 0Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M20 21v-9h5v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 12h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M15 33h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="c-faucet" viewBox="0 0 40 40"><path d="M10 31V17a8 8 0 0 1 16 0v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M6 31h8M23 20h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M14 9h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M26 25c-1 1.6-1.6 2.6-1.6 3.4a1.6 1.6 0 0 0 3.2 0c0-.8-.6-1.8-1.6-3.4Z" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="c-shower" viewBox="0 0 40 40"><path d="M9 34V9a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M16 16a7 4 0 0 1 14 0Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M18 21v2M23 21v3M28 21v2M20.5 26v2M25.5 26v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="c-cabin" viewBox="0 0 40 40"><path d="M8 6h24v28H8zM20 6v28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M17 18v4M23 18v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M11 11l4-3M25 11l4-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="c-toilet" viewBox="0 0 40 40"><path d="M11 6h10v12H11z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 18h22a11 8 0 0 1-11 8h-2a9 8 0 0 1-9-8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M15 26l-1 8h9l-1-7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="c-accessory" viewBox="0 0 40 40"><path d="M8 9h24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 9v12a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V9" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="20" cy="31" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="c-pump" viewBox="0 0 40 40"><circle cx="17" cy="21" r="8" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17" cy="21" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M25 18h8v6h-8M17 13V7h-4M17 7h6M9 31h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="c-ac" viewBox="0 0 40 40"><rect x="5" y="9" width="30" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 18h22M14 27l-2 4M20 27v4M26 27l2 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="c-boiler" viewBox="0 0 40 40"><rect x="11" y="5" width="18" height="26" rx="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 31v4M24 31v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="20" cy="13" r="2.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15 22h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="c-tank" viewBox="0 0 40 40"><path d="M10 10a10 4 0 0 1 20 0v18a10 4 0 0 1-20 0Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 10a10 4 0 0 0 20 0M10 19a10 4 0 0 0 20 0" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="c-pipe" viewBox="0 0 40 40"><path d="M6 14h14a8 8 0 0 1 8 8v12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M6 22h12a2 2 0 0 1 2 2v10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M6 12v12M18 32h12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
 
-    <section class="catalog container" id="katalogu" aria-labelledby="catalog-title">
-      <div class="section-heading">
-        <div><p class="section-kicker">02 / Katalogu</p><h2 id="catalog-title">Produktet</h2><p class="catalog-note">Produktet dhe çmimet e shënuara «demo» janë shembuj.</p></div>
-        <a class="text-link" href="#galeria">Shiko fotot</a>
-      </div>
-      <div class="catalog-bar">
-        <div class="filters" role="group" aria-label="Filtro kategorinë">
-          <button type="button" data-filter="Të gjitha" aria-pressed="true">Të gjitha</button>
-          <button type="button" data-filter="Lavamanë" aria-pressed="false">Lavamanë</button>
-          <button type="button" data-filter="Rubineta" aria-pressed="false">Rubineta</button>
-          <button type="button" data-filter="Dushe" aria-pressed="false">Dushe</button>
-          <button type="button" data-filter="Kabina dushi" aria-pressed="false">Kabina dushi</button>
-          <button type="button" data-filter="Aksesorë banje" aria-pressed="false">Aksesorë banje</button>
-          <button type="button" data-filter="WC dhe bide" aria-pressed="false">WC dhe bide</button>
-        </div>
-        <div class="catalog-controls">
-          <label class="search-box"><svg aria-hidden="true"><use href="assets/icons.svg#search"></use></svg><input id="search" type="search" placeholder="Kërko në kategori" aria-label="Kërko në kategorinë e zgjedhur"></label>
-        </div>
-      </div>
-      <p id="results-count" aria-live="polite">Duke ngarkuar katalogun…</p>
-      <div class="product-grid" id="product-grid"></div>
-      <button class="button button-dark" id="catalog-more" type="button" hidden>Shiko më shumë artikuj</button>
-      <div class="empty-state" id="empty-state" hidden><h3>Nuk ka ende artikuj të listuar në këtë kategori.</h3><button class="button button-dark" id="reset-filters">Shiko të gjitha</button></div>
-    </section>
+<a class="skip" href="#katalogu">Kalo te produktet</a>
 
-    <section class="showroom-gallery" id="galeria" aria-labelledby="gallery-title">
-      <div class="container gallery-inner"><div class="section-heading"><div><p class="section-kicker">03 / Galeria</p><h2 id="gallery-title">Showroom në foto</h2><p>Shfletoni ekspozitën dhe magazinën e Llaha.</p></div></div>
-      <div class="gallery-categories" role="group" aria-label="Kategoritë e fotove" hidden>
-        <button type="button" aria-pressed="false" aria-controls="new-showroom">Ekspozita</button>
-        <button type="button" aria-pressed="false" aria-controls="new-equipment">Pajisje në magazinë</button>
-        <button type="button" aria-pressed="false" aria-controls="new-stock">Magazina</button>
-        <button type="button" aria-pressed="false" aria-controls="ambient-photos"><img src="assets/showroom-4.webp" width="1240" height="1280" alt="" loading="lazy">Showroom</button>
-        <button type="button" aria-pressed="false" aria-controls="basin-photos"><img src="assets/showroom-detail-01.webp" width="1262" height="1280" alt="" loading="lazy">Lavamanë</button>
-        <button type="button" aria-pressed="false" aria-controls="faucet-photos"><img src="assets/showroom-faucet-01.webp" width="1046" height="1280" alt="" loading="lazy">Rubineta</button>
-        <button type="button" aria-pressed="false" aria-controls="shower-photos"><img src="assets/showroom-detail-06.webp" width="1280" height="930" alt="" loading="lazy">Dushe</button>
-        <button type="button" aria-pressed="false" aria-controls="cabin-photos"><img src="assets/showroom-cabin-01.webp" width="1118" height="1280" alt="" loading="lazy">Kabina dushi</button>
-        <button type="button" aria-pressed="false" aria-controls="accessory-photos"><img src="assets/showroom-accessory-01.webp" width="1280" height="1262" alt="" loading="lazy">Aksesorë banje</button>
-        <button type="button" aria-pressed="false" aria-controls="sanitary-photos"><img src="assets/showroom-sanitary-01.webp" width="1140" height="788" alt="" loading="lazy">WC dhe bide</button>
-      </div>
-      <section class="photo-group" id="new-showroom" aria-labelledby="new-showroom-title"><h3 id="new-showroom-title">Ekspozita</h3><div class="showroom-photos">
-          <a class="showroom-photo" href="assets/llaha-showroom-18.webp" data-showroom-photo><img src="assets/llaha-showroom-18.webp" width="960" height="1440" alt="Lavamanë në ekspozitë" loading="lazy"><span>Lavamanë në ekspozitë</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-01.webp" data-showroom-photo><img src="assets/llaha-showroom-01.webp" width="960" height="1440" alt="Pamje brenda showroom-it" loading="lazy"><span>Pamje brenda showroom-it</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-17.webp" data-showroom-photo><img src="assets/llaha-showroom-17.webp" width="1920" height="1280" alt="Rubineta kromi" loading="lazy"><span>Rubineta kromi</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-23.webp" data-showroom-photo><img src="assets/llaha-showroom-23.webp" width="960" height="1440" alt="Lavaman i zi" loading="lazy"><span>Lavaman i zi</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-25.webp" data-showroom-photo><img src="assets/llaha-showroom-25.webp" width="960" height="1440" alt="Rubineta në ekspozitë" loading="lazy"><span>Rubineta në ekspozitë</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-24.webp" data-showroom-photo><img src="assets/llaha-showroom-24.webp" width="960" height="1440" alt="Hyrja e Llaha" loading="lazy"><span>Hyrja e Llaha</span></a>
-      </div></section>
-      <section class="photo-group" id="new-equipment" aria-labelledby="new-equipment-title"><h3 id="new-equipment-title">Pajisje në magazinë</h3><div class="showroom-photos">
-          <a class="showroom-photo" href="assets/llaha-showroom-02.webp" data-showroom-photo><img src="assets/llaha-showroom-02.webp" width="960" height="1440" alt="Pompa dhe pajisje hidraulike" loading="lazy"><span>Pompa dhe pajisje hidraulike</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-03.webp" data-showroom-photo><img src="assets/llaha-showroom-03.webp" width="960" height="1440" alt="Kondicionerë muralë" loading="lazy"><span>Kondicionerë muralë</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-04.webp" data-showroom-photo><img src="assets/llaha-showroom-04.webp" width="960" height="1440" alt="Kondicionerë në ekspozitë" loading="lazy"><span>Kondicionerë në ekspozitë</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-05.webp" data-showroom-photo><img src="assets/llaha-showroom-05.webp" width="960" height="1440" alt="Pajisje në ekspozitë" loading="lazy"><span>Pajisje në ekspozitë</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-06.webp" data-showroom-photo><img src="assets/llaha-showroom-06.webp" width="1920" height="1280" alt="Kondicionerë Hakson" loading="lazy"><span>Kondicionerë Hakson</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-12.webp" data-showroom-photo><img src="assets/llaha-showroom-12.webp" width="960" height="1440" alt="Depozita metalike" loading="lazy"><span>Depozita metalike</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-19.webp" data-showroom-photo><img src="assets/llaha-showroom-19.webp" width="960" height="1440" alt="Bojlerë në ekspozitë" loading="lazy"><span>Bojlerë në ekspozitë</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-20.webp" data-showroom-photo><img src="assets/llaha-showroom-20.webp" width="960" height="1440" alt="Pajisje sanitare në ekspozitë" loading="lazy"><span>Pajisje sanitare në ekspozitë</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-21.webp" data-showroom-photo><img src="assets/llaha-showroom-21.webp" width="960" height="1440" alt="Pompa uji" loading="lazy"><span>Pompa uji</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-22.webp" data-showroom-photo><img src="assets/llaha-showroom-22.webp" width="960" height="1440" alt="Pompa dhe enë presioni" loading="lazy"><span>Pompa dhe enë presioni</span></a>
-      </div></section>
-      <section class="photo-group" id="new-stock" aria-labelledby="new-stock-title"><h3 id="new-stock-title">Magazina</h3><div class="showroom-photos">
-          <a class="showroom-photo" href="assets/llaha-showroom-07.webp" data-showroom-photo><img src="assets/llaha-showroom-07.webp" width="960" height="1440" alt="Rafte në magazinë" loading="lazy"><span>Rafte në magazinë</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-08.webp" data-showroom-photo><img src="assets/llaha-showroom-08.webp" width="960" height="1440" alt="Tuba të mbështjellë" loading="lazy"><span>Tuba të mbështjellë</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-09.webp" data-showroom-photo><img src="assets/llaha-showroom-09.webp" width="960" height="1440" alt="Tuba të paketuar" loading="lazy"><span>Tuba të paketuar</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-10.webp" data-showroom-photo><img src="assets/llaha-showroom-10.webp" width="960" height="1440" alt="Materiale të paketuara" loading="lazy"><span>Materiale të paketuara</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-11.webp" data-showroom-photo><img src="assets/llaha-showroom-11.webp" width="1743" height="1440" alt="Paleta në magazinë" loading="lazy"><span>Paleta në magazinë</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-13.webp" data-showroom-photo><img src="assets/llaha-showroom-13.webp" width="960" height="1440" alt="Materiale Pestan" loading="lazy"><span>Materiale Pestan</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-14.webp" data-showroom-photo><img src="assets/llaha-showroom-14.webp" width="1920" height="1280" alt="Depozita dhe materiale" loading="lazy"><span>Depozita dhe materiale</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-15.webp" data-showroom-photo><img src="assets/llaha-showroom-15.webp" width="1920" height="1280" alt="Tuba në oborr" loading="lazy"><span>Tuba në oborr</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-16.webp" data-showroom-photo><img src="assets/llaha-showroom-16.webp" width="960" height="1440" alt="Automjeti Llaha" loading="lazy"><span>Automjeti Llaha</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-26.webp" data-showroom-photo><img src="assets/llaha-showroom-26.webp" width="1920" height="1280" alt="Materiale në rafte" loading="lazy"><span>Materiale në rafte</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-27.webp" data-showroom-photo><img src="assets/llaha-showroom-27.webp" width="960" height="1440" alt="Pajisje të paketuara" loading="lazy"><span>Pajisje të paketuara</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-28.webp" data-showroom-photo><img src="assets/llaha-showroom-28.webp" width="960" height="1440" alt="Pamje brenda magazinës" loading="lazy"><span>Pamje brenda magazinës</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-29.webp" data-showroom-photo><img src="assets/llaha-showroom-29.webp" width="960" height="1440" alt="Tuba në bobina" loading="lazy"><span>Tuba në bobina</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-30.webp" data-showroom-photo><img src="assets/llaha-showroom-30.webp" width="1920" height="1280" alt="Oborri i magazinës" loading="lazy"><span>Oborri i magazinës</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-31.webp" data-showroom-photo><img src="assets/llaha-showroom-31.webp" width="1920" height="1280" alt="Materiale për instalime" loading="lazy"><span>Materiale për instalime</span></a>
-          <a class="showroom-photo" href="assets/llaha-showroom-32.webp" data-showroom-photo><img src="assets/llaha-showroom-32.webp" width="960" height="1440" alt="Materiale të paketuara në rafte" loading="lazy"><span>Materiale të paketuara në rafte</span></a>
-      </div></section>
-      <section class="photo-group" id="ambient-photos" aria-labelledby="ambient-photos-title">
-        <h3 id="ambient-photos-title">Brenda showroom-it</h3>
-        <div class="showroom-photos">
-        <a class="showroom-photo" href="assets/showroom-4.webp" data-showroom-photo><img src="assets/showroom-4.webp" width="1240" height="1280" loading="lazy" decoding="async" alt="Rreshta me dushe dhe aksesorë banjoje në showroom"><span>Brenda showroom-it</span></a>
-        <a class="showroom-photo" href="assets/showroom-1.webp" data-showroom-photo><img src="assets/showroom-1.webp" width="1263" height="1280" loading="lazy" decoding="async" alt="Kabinë dushi prej xhami dhe mobilie të bardha banjoje"><span>Kabinë dushi</span></a>
-        <a class="showroom-photo" href="assets/showroom-3.webp" data-showroom-photo><img src="assets/showroom-3.webp" width="1194" height="1280" loading="lazy" decoding="async" alt="Lavamanë mbi dollapë të bardhë, nën pasqyra të formave të ndryshme"><span>Lavamanë dhe pasqyra</span></a>
-        <a class="showroom-photo" href="assets/showroom-6.webp" data-showroom-photo><img src="assets/showroom-6.webp" width="1216" height="1280" loading="lazy" decoding="async" alt="Kolona dushi me finiturë të zezë, krom dhe ngjyrë ari"><span>Kolona dushi</span></a>
-        <a class="showroom-photo" href="assets/showroom-2.webp" data-showroom-photo><img src="assets/showroom-2.webp" width="1102" height="1280" loading="lazy" decoding="async" alt="WC dhe bide të varura, pasqyra dhe mobilie në showroom"><span>Pajisje sanitare</span></a>
-        <a class="showroom-photo" href="assets/showroom-5.webp" data-showroom-photo data-visible-height="937"><img src="assets/showroom-5.webp" width="807" height="1280" loading="lazy" decoding="async" alt="Ekspozitë me rubineta dhe dushe në mur"><span>Rubineta dhe dushe</span></a>
-        </div>
-      </section>
-      <section class="photo-group" id="basin-photos" aria-labelledby="basin-photos-title">
-        <h3 id="basin-photos-title">Lavamanë dhe rubineta</h3>
-        <div class="showroom-photos detail-photos">
-          <a class="showroom-photo" href="assets/showroom-detail-01.webp" data-showroom-photo><img src="assets/showroom-detail-01.webp" width="1262" height="1280" loading="lazy" decoding="async" alt="Lavaman i bardhë mbi banak me rubineta kromi në ekspozitë"><span>Lavamanë mbi banak</span></a>
-          <a class="showroom-photo" href="assets/showroom-detail-02.webp" data-showroom-photo><img src="assets/showroom-detail-02.webp" width="1251" height="1280" loading="lazy" decoding="async" alt="Lavamanë dekorativë në ngjyrë bakri, argjendi dhe ari"><span>Lavamanë dekorativë</span></a>
-          <a class="showroom-photo" href="assets/showroom-detail-03.webp" data-showroom-photo><img src="assets/showroom-detail-03.webp" width="1273" height="1280" loading="lazy" decoding="async" alt="Lavaman blu me motiv guri dhe rubinet kromi"><span>Lavaman me efekt guri</span></a>
-          <a class="showroom-photo" href="assets/showroom-detail-04.webp" data-showroom-photo><img src="assets/showroom-detail-04.webp" width="1219" height="1280" loading="lazy" decoding="async" alt="Rresht rubinetash të harkuar me finitura të ndryshme"><span>Rubineta të harkuar</span></a>
-          <a class="showroom-photo" href="assets/showroom-detail-05.webp" data-showroom-photo><img src="assets/showroom-detail-05.webp" width="1200" height="1280" loading="lazy" decoding="async" alt="Detaj i një rubineti të lartë kromi pranë lavamanit të bardhë"><span>Rubinet i lartë</span></a>
-        </div>
-      </section>
-      <section class="photo-group" id="faucet-photos" aria-labelledby="faucet-photos-title">
-        <h3 id="faucet-photos-title">Rubineta nga afër</h3>
-        <div class="showroom-photos">
-          <a class="showroom-photo" href="assets/showroom-faucet-01.webp" data-showroom-photo><img src="assets/showroom-faucet-01.webp" width="1046" height="1280" loading="lazy" decoding="async" alt="Rubinet kromi me dorezë ovale të hapur mbi lavaman"><span>Rubinet me dorezë të hapur</span></a>
-          <a class="showroom-photo" href="assets/showroom-faucet-02.webp" data-showroom-photo><img src="assets/showroom-faucet-02.webp" width="1118" height="1280" loading="lazy" decoding="async" alt="Rubinet kromi me grykë të shkurtër dhe dorezë të hapur"><span>Rubinet për bide</span></a>
-          <a class="showroom-photo" href="assets/showroom-faucet-03.webp" data-showroom-photo><img src="assets/showroom-faucet-03.webp" width="1174" height="1280" loading="lazy" decoding="async" alt="Rubinet me trup kromi dhe dorezë të gjerë mbi lavaman të bardhë"><span>Rubinet me dorezë të gjerë</span></a>
-          <a class="showroom-photo" href="assets/showroom-faucet-04.webp" data-showroom-photo><img src="assets/showroom-faucet-04.webp" width="1062" height="1280" loading="lazy" decoding="async" alt="Rubinet me finiturë kromi dhe grykë të lëvizshme"><span>Rubinet kromi për bide</span></a>
-          <a class="showroom-photo" href="assets/showroom-faucet-05.webp" data-showroom-photo><img src="assets/showroom-faucet-05.webp" width="1149" height="1280" loading="lazy" decoding="async" alt="Detaj i një rubineti kromi me dorezë të sheshtë"><span>Rubinet lavamani në krom</span></a>
-          <a class="showroom-photo" href="assets/showroom-faucet-06.webp" data-showroom-photo><img src="assets/showroom-faucet-06.webp" width="1074" height="1280" loading="lazy" decoding="async" alt="Rubinet me një dorezë mbi banak të errët"><span>Rubinet me finiturë të lustruar</span></a>
-          <a class="showroom-photo" href="assets/showroom-faucet-07.webp" data-showroom-photo><img src="assets/showroom-faucet-07.webp" width="1121" height="1280" loading="lazy" decoding="async" alt="Rubinet me trup të zi dhe dorezë kromi"><span>Rubinet i zi dhe krom</span></a>
-          <a class="showroom-photo" href="assets/showroom-faucet-08.webp" data-showroom-photo><img src="assets/showroom-faucet-08.webp" width="1065" height="1280" loading="lazy" decoding="async" alt="Rubinet me trup të bardhë mbi banak gri"><span>Rubinet i bardhë me krom</span></a>
-          <a class="showroom-photo" href="assets/showroom-faucet-09.webp" data-showroom-photo><img src="assets/showroom-faucet-09.webp" width="1166" height="1280" loading="lazy" decoding="async" alt="Rubinet me trup të bardhë, dorezë kromi dhe grykë të lëvizshme"><span>Rubinet i bardhë për bide</span></a>
-        </div>
-      </section>
-      <section class="photo-group" id="shower-photos" aria-labelledby="shower-photos-title">
-        <h3 id="shower-photos-title">Dushe</h3>
-        <div class="showroom-photos detail-photos">
-          <a class="showroom-photo" href="assets/showroom-detail-06.webp" data-showroom-photo><img src="assets/showroom-detail-06.webp" width="1280" height="930" loading="lazy" decoding="async" alt="Koka dushi të formave të ndryshme dhe komandues të montuar në mur"><span>Dushe muri</span></a>
-          <a class="showroom-photo" href="assets/showroom-detail-07.webp" data-showroom-photo><img src="assets/showroom-detail-07.webp" width="1280" height="985" loading="lazy" decoding="async" alt="Dy koka dushi të rrumbullakëta në të zezë dhe ngjyrë ari"><span>Koka dushi të rrumbullakëta</span></a>
-          <a class="showroom-photo" href="assets/showroom-detail-08.webp" data-showroom-photo><img src="assets/showroom-detail-08.webp" width="1088" height="956" loading="lazy" decoding="async" alt="Kolona dushi të rrumbullakëta në të zezë dhe krom"><span>Kolona dushi</span></a>
-          <a class="showroom-photo" href="assets/showroom-detail-09.webp" data-showroom-photo><img src="assets/showroom-detail-09.webp" width="1280" height="886" loading="lazy" decoding="async" alt="Kolona dushi në të zezë dhe krom, të pajisura me dush dore"><span>Kolona me dush dore</span></a>
-          <a class="showroom-photo" href="assets/showroom-detail-10.webp" data-showroom-photo><img src="assets/showroom-detail-10.webp" width="1143" height="957" loading="lazy" decoding="async" alt="Dy kolona dushi me finiturë kromi dhe ngjyrë ari"><span>Dushe në krom dhe ngjyrë ari</span></a>
-        </div>
-      </section>
-      <section class="photo-group" id="sanitary-photos" aria-labelledby="sanitary-photos-title">
-        <h3 id="sanitary-photos-title">WC dhe bide</h3>
-        <div class="showroom-photos">
-          <a class="showroom-photo" href="assets/showroom-sanitary-01.webp" data-showroom-photo><img src="assets/showroom-sanitary-01.webp" width="1140" height="788" loading="lazy" decoding="async" alt="Rresht WC-sh dhe bidesh të varura nën panele shkarkimi"><span>WC dhe bide në ekspozitë</span></a>
-          <a class="showroom-photo" href="assets/showroom-sanitary-02.webp" data-showroom-photo><img src="assets/showroom-sanitary-02.webp" width="1280" height="978" loading="lazy" decoding="async" alt="WC dhe bide të bardha me forma këndore në mur të errët"><span>Set me forma këndore</span></a>
-          <a class="showroom-photo" href="assets/showroom-sanitary-03.webp" data-showroom-photo><img src="assets/showroom-sanitary-03.webp" width="1280" height="923" loading="lazy" decoding="async" alt="WC e bardhë pranë një bideje me rubinet kromi"><span>WC dhe bide të rrumbullakosura</span></a>
-          <a class="showroom-photo" href="assets/showroom-sanitary-04.webp" data-showroom-photo><img src="assets/showroom-sanitary-04.webp" width="1235" height="936" loading="lazy" decoding="async" alt="WC e varur e bardhë me një komandë kromi anash"><span>WC me komandë anësore</span></a>
-          <a class="showroom-photo" href="assets/showroom-sanitary-05.webp" data-showroom-photo><img src="assets/showroom-sanitary-05.webp" width="1280" height="950" loading="lazy" decoding="async" alt="Bide me rubinet kromi dhe WC e bardhë pranë saj"><span>Set i bardhë me rubinet kromi</span></a>
-          <a class="showroom-photo" href="assets/showroom-sanitary-06.webp" data-showroom-photo><img src="assets/showroom-sanitary-06.webp" width="1259" height="974" loading="lazy" decoding="async" alt="Bide dhe WC të varura përballë murit me efekt mermeri të errët"><span>Set pranë murit me efekt mermeri</span></a>
-          <a class="showroom-photo" href="assets/showroom-sanitary-07.webp" data-showroom-photo><img src="assets/showroom-sanitary-07.webp" width="1280" height="927" loading="lazy" decoding="async" alt="Pamje nga afër e bidesë me rubinet dhe WC-së në ekspozitë"><span>Set sanitar nga afër</span></a>
-          <a class="showroom-photo" href="assets/showroom-sanitary-08.webp" data-showroom-photo><img src="assets/showroom-sanitary-08.webp" width="1280" height="933" loading="lazy" decoding="async" alt="WC e varur dhe bide me rubinet kromi mbi dysheme me pamje druri"><span>WC dhe bide në mur gri</span></a>
-          <a class="showroom-photo" href="assets/showroom-sanitary-09.webp" data-showroom-photo><img src="assets/showroom-sanitary-09.webp" width="1280" height="923" loading="lazy" decoding="async" alt="Bide e bardhë me rubinet të zi pranë WC-së së varur"><span>Set me rubinet të zi</span></a>
-        </div>
-      </section>
-      <section class="photo-group" id="cabin-photos" aria-labelledby="cabin-photos-title">
-        <h3 id="cabin-photos-title">Kabina dushi</h3>
-        <div class="showroom-photos">
-          <a class="showroom-photo" href="assets/showroom-cabin-01.webp" data-showroom-photo><img src="assets/showroom-cabin-01.webp" width="1118" height="1280" loading="lazy" decoding="async" alt="Kabinë dushi prej xhami me profile dhe doreza të zeza"><span>Kabinë me profile të zeza</span></a>
-          <a class="showroom-photo" href="assets/showroom-cabin-02.webp" data-showroom-photo><img src="assets/showroom-cabin-02.webp" width="1035" height="1280" loading="lazy" decoding="async" alt="Kabinë dushi e rrumbullakosur me xham mat dhe doreza kromi"><span>Kabinë me xham mat</span></a>
-          <a class="showroom-photo" href="assets/showroom-cabin-03.webp" data-showroom-photo><img src="assets/showroom-cabin-03.webp" width="1016" height="1280" loading="lazy" decoding="async" alt="Kabinë dushi me xham transparent dhe profile me shkëlqim"><span>Kabinë me xham transparent</span></a>
-        </div>
-      </section>
-      <section class="photo-group" id="accessory-photos" aria-labelledby="accessory-photos-title">
-        <h3 id="accessory-photos-title">Aksesorë banje</h3>
-        <div class="showroom-photos">
-          <a class="showroom-photo" href="assets/showroom-accessory-01.webp" data-showroom-photo><img src="assets/showroom-accessory-01.webp" width="1280" height="1262" loading="lazy" decoding="async" alt="Set muri me mbajtëse peshqiri, sapuni, gote dhe letre higjienike"><span>Set me finiturë mat</span></a>
-          <a class="showroom-photo" href="assets/showroom-accessory-02.webp" data-showroom-photo><img src="assets/showroom-accessory-02.webp" width="1280" height="1248" loading="lazy" decoding="async" alt="Mbajtëse peshqirësh, varëse dhe shportë të zeza për banjë"><span>Set aksesorësh të zinj</span></a>
-          <a class="showroom-photo" href="assets/showroom-accessory-03.webp" data-showroom-photo><img src="assets/showroom-accessory-03.webp" width="1280" height="1262" loading="lazy" decoding="async" alt="Rafte dhe shporta metalike për dush, me forma këndore dhe të rrumbullakosura"><span>Rafte dhe shporta dushi</span></a>
-          <a class="showroom-photo" href="assets/showroom-accessory-04.webp" data-showroom-photo><img src="assets/showroom-accessory-04.webp" width="1272" height="1280" loading="lazy" decoding="async" alt="Aksesorë muri me finiturë kromi dhe baza këndore"><span>Set me forma këndore</span></a>
-          <a class="showroom-photo" href="assets/showroom-accessory-05.webp" data-showroom-photo><img src="assets/showroom-accessory-05.webp" width="1280" height="1216" loading="lazy" decoding="async" alt="Ekspozitë me varëse, mbajtëse peshqirësh dhe mbajtëse sapuni"><span>Mbajtëse dhe varëse muri</span></a>
-          <a class="showroom-photo" href="assets/showroom-accessory-06.webp" data-showroom-photo><img src="assets/showroom-accessory-06.webp" width="1128" height="1280" loading="lazy" decoding="async" alt="Unazë dhe shufër peshqirësh me varëse dhe mbajtëse me baza katrore"><span>Set me baza katrore</span></a>
-          <a class="showroom-photo" href="assets/showroom-accessory-07.webp" data-showroom-photo><img src="assets/showroom-accessory-07.webp" width="1280" height="1271" loading="lazy" decoding="async" alt="Aksesorë metalikë me shkëlqim, të montuar në një panel të zi"><span>Set me finiturë të lustruar</span></a>
-        </div>
-      </section>
-      <nav id="gallery-pagination" class="gallery-pagination" aria-label="Faqet e fotove"></nav>
-      <button class="button button-dark" id="gallery-open" type="button" aria-haspopup="dialog" hidden><span></span></button>
-      </div>
-    </section>
-
-    <section class="showroom" id="showroom" aria-labelledby="showroom-title">
-      <div class="container showroom-layout">
-        <div class="showroom-info" id="kontakt">
-          <p class="section-kicker">04 / Showroom</p>
-          <h2 id="showroom-title">Na vizitoni në Elbasan</h2>
-          <p>Showroom dhe magazinë</p>
-          <address>Rruga Thoma Kalefi<br>Elbasan 3001, Shqipëri</address>
-          <div class="contact-phones" aria-label="Numrat e telefonit">
-            <a class="text-link" href="tel:+355696260753">069 626 0753</a>
-            <a class="text-link" href="tel:+355694422921">069 442 2921</a>
-          </div>
-          <div class="contact-actions">
-            <a class="button button-dark" href="https://maps.app.goo.gl/j5n2jG6WvGMEQSw58?g_st=iw" target="_blank" rel="noopener">Udhëzime në Google Maps</a>
-            <a class="text-link" href="https://www.instagram.com/hidrosanitarellaha/" target="_blank" rel="noopener">Na gjeni në Instagram</a>
-          </div>
-        </div>
-        <iframe class="store-map" title="Harta e Hidrosanitare Llaha në Elbasan" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Hidrosanitare+LLAHA%2C+Rruga+Thoma+Kalefi%2C+Elbasan+3001&amp;ftid=0x135043ad4d9ef709%3A0x833a648a2287b9f3&amp;z=16&amp;output=embed" allowfullscreen></iframe>
-      </div>
-    </section>
-  </main>
-
-  <footer class="container footer">
-    <a class="brand" href="#" aria-label="Hidrosanitare Llaha, kreu"><img src="assets/llaha-logo-transparent.png" width="1032" height="471" alt="Llaha Hidrosanitare"></a>
-    <p>© 2026 Hidrosanitare Llaha</p>
-    <a class="text-link" href="https://www.instagram.com/hidrosanitarellaha/" target="_blank" rel="noopener">Instagram</a>
-  </footer>
-
-  <dialog id="navigation" class="menu-dialog" aria-label="Menuja kryesore">
-    <div class="menu-top"><h2>Menu</h2><button class="dialog-close icon-button menu-close" aria-label="Mbyll menunë" autofocus>×</button></div>
-    <nav class="menu-links" aria-label="Lidhjet e menusë">
-      <a href="#koleksionet">Kategoritë</a>
-      <a href="#katalogu">Produktet</a>
-      <a href="#galeria">Galeria</a>
+<header class="site-header is-over" data-header>
+  <div class="head-row">
+    <button class="icon-btn only-mobile" type="button" data-open-drawer="menu-drawer" aria-label="Hap menunë"><svg><use href="#i-grid"/></svg></button>
+    <a class="logo" href="#" aria-label="Hidrosanitare Llaha, kreu">
+      <img class="logo-white" src="assets/llaha-logo-white.png" alt="Hidrosanitare Llaha" width="200" height="61">
+      <img class="logo-color" src="assets/llaha-logo-color.png" alt="" width="200" height="61">
+    </a>
+    <button class="cat-btn only-desktop" type="button" data-mega-toggle aria-expanded="false" aria-controls="mega">
+      <svg><use href="#i-grid"/></svg><span>Kategoritë</span><svg class="chev"><use href="#i-down"/></svg>
+    </button>
+    <nav class="head-links only-desktop" aria-label="Kryesore">
+      <a href="#projekte">Projekte</a>
       <a href="#showroom">Showroom</a>
-      <a href="#kontakt">Kontakt</a>
+      <button type="button" class="link-red" data-open-quote>Kërko ofertë</button>
     </nav>
-    <p class="menu-address">Rruga Thoma Kalefi, Elbasan</p>
-    <div class="contact-phones" aria-label="Numrat e telefonit">
-      <a class="text-link" href="tel:+355696260753">069 626 0753</a>
-      <a class="text-link" href="tel:+355694422921">069 442 2921</a>
+    <button class="search-bar" type="button" data-open-search aria-label="Kërko produkt">
+      <svg><use href="#i-search"/></svg><span>Kërko produkt, kategori ose markë</span><kbd>Ctrl K</kbd>
+    </button>
+    <div class="head-actions">
+      <button class="icon-btn only-mobile" type="button" data-open-search aria-label="Kërko"><svg><use href="#i-search"/></svg></button>
+      <button class="icon-btn" type="button" data-open-drawer="saved-drawer" aria-label="Të ruajturat"><svg><use href="#i-heart"/></svg><b class="count" data-saved-count hidden>0</b></button>
+      <button class="icon-btn" type="button" data-open-drawer="cart-drawer" aria-label="Shporta"><svg><use href="#i-bag"/></svg><b class="count" data-cart-count>0</b></button>
     </div>
-    <a class="text-link" href="https://www.instagram.com/hidrosanitarellaha/" target="_blank" rel="noopener">@hidrosanitarellaha</a>
-  </dialog>
-  <dialog id="photo-dialog" class="photo-dialog" aria-label="Fotot e showroom-it">
-    <button class="dialog-close icon-button" aria-label="Mbyll foton" autofocus>×</button>
-    <div class="photo-frame"><img src="assets/showroom-4.webp" alt="" loading="lazy"></div>
-    <div class="photo-controls">
-      <button class="photo-previous" aria-label="Fotoja e mëparshme">E mëparshme</button>
-      <p class="photo-caption" aria-live="polite"></p>
-      <button class="photo-next" aria-label="Fotoja tjetër">Tjetra</button>
+  </div>
+
+  <div class="mega" id="mega" data-mega hidden>
+    <div class="mega-inner">
+      <div class="mega-col mega-depts">
+        <p class="eyebrow dark">Katalogu</p>
+        <ul data-mega-depts></ul>
+        <a class="mega-all" href="#katalogu" data-filter="Të gjitha">Të gjitha produktet</a>
+      </div>
+      <div class="mega-col mega-fams">
+        <h3 data-mega-title>Hidrosanitare</h3>
+        <a class="mega-link-under" href="#katalogu" data-mega-dept-link>Shiko koleksionin</a>
+        <ul data-mega-fams></ul>
+      </div>
+      <div class="mega-col mega-picks" data-mega-picks></div>
+      <figure class="mega-visual"><img data-mega-img src="assets/showroom-4.webp" alt=""></figure>
+      <button class="mega-close icon-btn" type="button" data-mega-close aria-label="Mbyll"><svg><use href="#i-close"/></svg></button>
     </div>
-  </dialog>
-  <dialog id="product-dialog" class="product-dialog" aria-label="Detajet e produktit"><button class="dialog-close icon-button" aria-label="Mbyll detajet">×</button><div id="product-detail"></div></dialog>
+  </div>
+</header>
+<div class="mega-scrim" data-mega-close hidden></div>
+
+<main id="main">
+  <h1 class="sr-only">Hidrosanitare Llaha, showroom dhe magazinë në Elbasan</h1>
+
+  <section class="hero hero-transition" data-hero aria-roledescription="karusel" aria-label="Koleksionet e Llaha">
+    <div class="hero-media">
+      <figure class="hero-slide is-active" data-slide>
+        <img src="assets/llaha-showroom-17.webp" alt="Mur me rubineta kromi në showroom-in Llaha" fetchpriority="high">
+        <button class="hotspot" type="button" style="--x:52%;--y:46%" data-filter="Rubineta"><svg><use href="#i-plus"/></svg><span>Rubineta kromi</span></button>
+      </figure>
+      <figure class="hero-slide" data-slide>
+        <img src="assets/showroom-sanitary-06.webp" alt="WC dhe bide të varura pranë murit me efekt mermeri" loading="lazy">
+        <button class="hotspot" type="button" style="--x:62%;--y:62%" data-filter="WC dhe bide"><svg><use href="#i-plus"/></svg><span>WC dhe bide</span></button>
+      </figure>
+      <figure class="hero-slide" data-slide>
+        <img src="assets/llaha-showroom-06.webp" alt="Kondicionerë Hakson në showroom" loading="lazy">
+        <button class="hotspot" type="button" style="--x:60%;--y:66%" data-filter="Klimatizim"><svg><use href="#i-plus"/></svg><span>Kondicionerë Hakson</span></button>
+      </figure>
+      <figure class="hero-slide" data-slide>
+        <img src="assets/llaha-showroom-30.webp" alt="Oborri i magazinës Llaha me tuba" loading="lazy">
+        <button class="hotspot" type="button" style="--x:46%;--y:60%" data-filter="Tuba dhe rakorderi"><svg><use href="#i-plus"/></svg><span>Tuba dhe rakorderi</span></button>
+      </figure>
+      <div class="hero-night" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-card">
+      <div class="hero-copy" data-hero-copy>
+        <div class="hero-text is-active" data-copy>
+          <p class="eyebrow">Rubineteri</p>
+          <p class="hero-title">Uji, me <em>stil.</em></p>
+          <a class="btn btn-light" href="#katalogu" data-filter="Rubineta">Zbulo rubinetat</a>
+        </div>
+        <div class="hero-text" data-copy>
+          <p class="eyebrow">Hidrosanitare</p>
+          <p class="hero-title">Banjo me <em>karakter.</em></p>
+          <a class="btn btn-light" href="#katalogu" data-filter="WC dhe bide">Shiko sanitaret</a>
+        </div>
+        <div class="hero-text" data-copy>
+          <p class="eyebrow">Klimatizim · Hakson · Bosch</p>
+          <p class="hero-title">Freski në <em>çdo stinë.</em></p>
+          <a class="btn btn-light" href="#katalogu" data-filter="Ngrohje dhe ftohje">Shiko kondicionerët</a>
+        </div>
+        <div class="hero-text" data-copy>
+          <p class="eyebrow">Magazina · Elbasan</p>
+          <p class="hero-title">Gjithçka për <em>instalimin.</em></p>
+          <a class="btn btn-light" href="#katalogu" data-filter="Hidraulike">Shiko hidraulikën</a>
+        </div>
+      </div>
+
+      <div class="hero-bar">
+        <div class="daynight" role="group" aria-label="Drita e fotos">
+          <button type="button" data-mode="day" aria-pressed="false"><svg><use href="#i-sun"/></svg><span>Ditë</span></button>
+          <button type="button" data-mode="night" aria-pressed="false"><svg><use href="#i-moon"/></svg><span>Mbrëmje</span></button>
+        </div>
+        <div class="hero-dashes only-mobile" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="hero-nav">
+          <div class="hero-thumbs only-desktop">
+            <button type="button" data-goto="0" aria-label="Rubineteri"><img src="assets/llaha-showroom-17.webp" alt=""></button>
+            <button type="button" data-goto="1" aria-label="Hidrosanitare"><img src="assets/showroom-sanitary-06.webp" alt=""></button>
+            <button type="button" data-goto="2" aria-label="Klimatizim"><img src="assets/llaha-showroom-06.webp" alt=""></button>
+            <button type="button" data-goto="3" aria-label="Magazina"><img src="assets/llaha-showroom-30.webp" alt=""></button>
+          </div>
+          <div class="hero-arrows">
+            <button class="round-btn glass" type="button" data-hero-prev aria-label="E mëparshmja"><svg><use href="#i-left"/></svg></button>
+            <button class="round-btn glass" type="button" data-hero-next aria-label="Tjetra"><svg><use href="#i-right"/></svg></button>
+            <button class="round-btn glass" type="button" data-hero-play aria-label="Ndalo"><svg><use href="#i-pause"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="kategorite" aria-labelledby="cats-title">
+    <div class="room">
+      <div class="section-head">
+        <h2 id="cats-title">Bli sipas kategorisë</h2>
+        <div class="head-tools">
+          <a class="u-link" href="#katalogu" data-filter="Të gjitha">Shiko të gjitha</a>
+          <button class="round-btn" type="button" data-rail-prev="cats-rail" aria-label="Majtas"><svg><use href="#i-left"/></svg></button>
+          <button class="round-btn" type="button" data-rail-next="cats-rail" aria-label="Djathtas"><svg><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="rail cat-rail" id="cats-rail" data-cat-tiles></div>
+    </div>
+  </section>
+
+  <section class="section tint" aria-labelledby="ready-title">
+    <div class="room">
+      <div class="section-head">
+        <h2 id="ready-title">Gati për porosi</h2>
+        <div class="head-tools">
+          <a class="u-link" href="#katalogu" data-filter="Të gjitha">Shiko të gjitha</a>
+          <button class="round-btn" type="button" data-rail-prev="ready-rail" aria-label="Majtas"><svg><use href="#i-left"/></svg></button>
+          <button class="round-btn" type="button" data-rail-next="ready-rail" aria-label="Djathtas"><svg><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="rail product-rail" id="ready-rail" data-ready-rail></div>
+      <div class="rail-progress" data-progress="ready-rail"><i></i></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="room">
+      <article class="feature">
+        <img src="assets/showroom-detail-09.webp" alt="Kolona dushi në të zezë dhe krom" loading="lazy">
+        <div class="feature-copy">
+          <p class="eyebrow">Dushe · Kolona dushi</p>
+          <h2 class="feature-title">Dushi, <em>si në hotel.</em></h2>
+          <a class="btn btn-light" href="#katalogu" data-filter="Dushe">Shiko dushet</a>
+        </div>
+        <button class="hotspot" type="button" style="--x:70%;--y:42%" data-filter="Dushe"><svg><use href="#i-plus"/></svg><span>Kolonë me dush dore</span></button>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="bath-title">
+    <div class="room">
+      <div class="section-head">
+        <h2 id="bath-title">Për banjën tuaj</h2>
+        <div class="head-tools"><a class="u-link" href="#katalogu" data-filter="Hidrosanitare">Shiko të gjitha</a></div>
+      </div>
+      <div class="tile-grid">
+        <a class="photo-tile" href="#katalogu" data-filter="Kabina dushi"><img src="assets/showroom-1.webp" alt="" loading="lazy"><span>Kabina dushi</span><svg><use href="#i-plus"/></svg></a>
+        <a class="photo-tile" href="#katalogu" data-filter="Lavamanë"><img src="assets/showroom-3.webp" alt="" loading="lazy"><span>Lavamanë dhe mobilje</span><svg><use href="#i-plus"/></svg></a>
+        <a class="photo-tile" href="#katalogu" data-filter="WC dhe bide"><img src="assets/showroom-2.webp" alt="" loading="lazy"><span>WC dhe bide</span><svg><use href="#i-plus"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="kit-title">
+    <div class="room">
+      <article class="kit" data-kit>
+        <figure class="kit-media">
+          <img data-kit-img src="assets/showroom-faucet-05.webp" alt="Rubinet lavamani në finiturën e zgjedhur" loading="lazy">
+          <span class="kit-tag" data-kit-tag>Krom</span>
+        </figure>
+        <div class="kit-panel">
+          <p class="eyebrow">Rubineteri · Set banjoje</p>
+          <h2 class="feature-title dark" id="kit-title">Krijo <em>setin tënd</em></h2>
+          <div class="swatches" role="radiogroup" aria-label="Finitura" data-kit-swatches></div>
+          <p class="kit-finish" data-kit-finish>Finitura: Krom</p>
+          <ul class="kit-list">
+            <li><label><input type="checkbox" checked value="Rubinet lavamani"><span class="box"><svg><use href="#i-check"/></svg></span>Rubinet lavamani</label><span>Sipas ofertës</span></li>
+            <li><label><input type="checkbox" checked value="Rubinet bideje"><span class="box"><svg><use href="#i-check"/></svg></span>Rubinet bideje</label><span>Sipas ofertës</span></li>
+            <li><label><input type="checkbox" checked value="Kolonë dushi"><span class="box"><svg><use href="#i-check"/></svg></span>Kolonë dushi</label><span>Sipas ofertës</span></li>
+          </ul>
+          <div class="kit-foot">
+            <p><small>Çmimi</small><b>Sipas ofertës</b></p>
+            <button class="btn btn-dark" type="button" data-kit-add><svg><use href="#i-bag"/></svg>Shto në shportë</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="room">
+      <article class="feature">
+        <img src="assets/llaha-showroom-26.webp" alt="Rafte me produkte të paketuara në magazinë" loading="lazy">
+        <div class="feature-copy">
+          <p class="eyebrow">Magazina · Elbasan</p>
+          <h2 class="feature-title">Gjithçka <em>në stok.</em></h2>
+          <a class="btn btn-light" href="#galeria" data-gallery-tab="magazina">Shiko magazinën</a>
+        </div>
+        <button class="hotspot" type="button" style="--x:64%;--y:52%" data-filter="Pompa uji"><svg><use href="#i-plus"/></svg><span>Pompa dhe pajisje</span></button>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="picks-title">
+    <div class="room">
+      <div class="section-head">
+        <h2 id="picks-title">Përzgjedhja e Llaha</h2>
+        <div class="head-tools">
+          <button class="round-btn" type="button" data-rail-prev="picks-rail" aria-label="Majtas"><svg><use href="#i-left"/></svg></button>
+          <button class="round-btn" type="button" data-rail-next="picks-rail" aria-label="Djathtas"><svg><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="tabs" role="tablist" data-picks-tabs></div>
+      <div class="rail product-rail" id="picks-rail" data-picks-rail></div>
+      <div class="rail-progress" data-progress="picks-rail"><i></i></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="room">
+      <article class="feature">
+        <img src="assets/llaha-showroom-14.webp" alt="Depozita inoksi dhe enë presioni në oborrin e Llaha" loading="lazy">
+        <div class="feature-copy">
+          <p class="eyebrow">Hidraulike · Depozita</p>
+          <h2 class="feature-title">Presion i <em>qëndrueshëm.</em></h2>
+          <a class="btn btn-light" href="#katalogu" data-filter="Hidraulike">Zbulo hidraulikën</a>
+        </div>
+        <button class="hotspot" type="button" style="--x:58%;--y:48%" data-filter="Depozita"><svg><use href="#i-plus"/></svg><span>Depozita inoksi</span></button>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="room duo">
+      <article class="duo-card">
+        <div class="compare" data-compare style="--pos:50%">
+          <img src="assets/showroom-sanitary-08.webp" alt="Set sanitar mbi mur gri" loading="lazy">
+          <img class="compare-top" src="assets/showroom-sanitary-06.webp" alt="Set sanitar pranë murit me efekt mermeri" loading="lazy">
+          <span class="compare-line" aria-hidden="true"><b><svg><use href="#i-swap"/></svg></b></span>
+          <input type="range" min="0" max="100" value="50" aria-label="Krahaso dy stilet">
+        </div>
+        <div class="duo-foot">
+          <div><h3>Dy stile për banjën</h3><p>Lëvizni vijën për të krahasuar.</p></div>
+          <a class="u-link" href="#katalogu" data-filter="WC dhe bide">Sanitaret</a>
+        </div>
+      </article>
+      <article class="duo-card">
+        <div class="glass-pick" data-glass>
+          <img src="assets/showroom-cabin-03.webp" alt="Kabinë dushi me xham transparent" data-glass-img loading="lazy">
+          <div class="seg" role="group" aria-label="Lloji i xhamit">
+            <button type="button" aria-pressed="true" data-glass-src="assets/showroom-cabin-03.webp" data-glass-alt="Kabinë dushi me xham transparent">Transparent</button>
+            <button type="button" aria-pressed="false" data-glass-src="assets/showroom-cabin-02.webp" data-glass-alt="Kabinë dushi me xham mat">Mat</button>
+            <button type="button" aria-pressed="false" data-glass-src="assets/showroom-cabin-01.webp" data-glass-alt="Kabinë dushi me profile të zeza">Profile të zeza</button>
+          </div>
+        </div>
+        <div class="duo-foot">
+          <div><h3>Zgjidhni xhamin</h3><p>Krahasoni kabinat para se të vini në showroom.</p></div>
+          <a class="u-link" href="#katalogu" data-filter="Kabina dushi">Kabinat</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section tint" id="katalogu" aria-labelledby="catalog-title">
+    <div class="room">
+      <div class="section-head">
+        <div>
+          <h2 id="catalog-title">Të gjitha produktet</h2>
+          <p class="section-sub" data-catalog-count>Duke ngarkuar katalogun…</p>
+        </div>
+        <label class="inline-search">
+          <svg><use href="#i-search"/></svg>
+          <input type="search" placeholder="Kërko në katalog" data-catalog-search aria-label="Kërko në katalog">
+        </label>
+      </div>
+      <div class="chips" data-dept-chips></div>
+      <div class="chips chips-sub" data-fam-chips></div>
+      <div class="grid" data-grid></div>
+      <div class="grid-empty" data-grid-empty hidden>
+        <h3>Nuk gjetëm produkte.</h3>
+        <p>Provoni një kërkim tjetër ose na pyesni direkt.</p>
+        <button class="btn btn-dark" type="button" data-open-quote>Kërko ofertë</button>
+      </div>
+      <div class="grid-more"><button class="btn btn-outline" type="button" data-grid-more hidden>Shfaq më shumë</button></div>
+      <p class="fine">Çmimet e shënuara janë orientuese dhe konfirmohen nga Llaha. Për produktet pa çmim kërkoni ofertë.</p>
+    </div>
+  </section>
+
+  <section class="section" id="projekte" aria-labelledby="proj-title">
+    <div class="room">
+      <div class="section-head"><h2 id="proj-title">Përgatit projektin tënd</h2></div>
+      <div class="tile-grid">
+        <article class="project" data-project>
+          <img src="assets/showroom-2.webp" alt="Banjo e plotë në showroom" loading="lazy">
+          <button type="button" aria-expanded="false"><span>Banjo e re</span><svg><use href="#i-plus"/></svg></button>
+          <div class="project-list" hidden>
+            <a href="#katalogu" data-filter="Lavamanë">Lavamanë</a><a href="#katalogu" data-filter="Rubineta">Rubineta</a><a href="#katalogu" data-filter="WC dhe bide">WC dhe bide</a><a href="#katalogu" data-filter="Kabina dushi">Kabina dushi</a><a href="#katalogu" data-filter="Aksesorë banje">Aksesorë banje</a>
+          </div>
+        </article>
+        <article class="project" data-project>
+          <img src="assets/llaha-showroom-29.webp" alt="Tuba në bobina" loading="lazy">
+          <button type="button" aria-expanded="false"><span>Instalime hidraulike</span><svg><use href="#i-plus"/></svg></button>
+          <div class="project-list" hidden>
+            <a href="#katalogu" data-filter="Tuba dhe rakorderi">Tuba dhe rakorderi</a><a href="#katalogu" data-filter="Pompa uji">Pompa uji</a><a href="#katalogu" data-filter="Depozita">Depozita</a>
+          </div>
+        </article>
+        <article class="project" data-project>
+          <img src="assets/llaha-showroom-04.webp" alt="Kondicionerë në ekspozitë" loading="lazy">
+          <button type="button" aria-expanded="false"><span>Ngrohje dhe klimatizim</span><svg><use href="#i-plus"/></svg></button>
+          <div class="project-list" hidden>
+            <a href="#katalogu" data-filter="Klimatizim">Kondicionerë</a><a href="#katalogu" data-filter="Bojlerë">Bojlerë</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="room">
+      <article class="feature">
+        <img src="assets/llaha-showroom-31.webp" alt="Tuba dhe materiale në oborrin e magazinës" loading="lazy">
+        <div class="feature-copy">
+          <p class="eyebrow">Tuba · Rakorderi</p>
+          <h2 class="feature-title">Për çdo <em>instalim.</em></h2>
+          <a class="btn btn-light" href="#katalogu" data-filter="Tuba dhe rakorderi">Shiko tubat</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="markat" aria-labelledby="brands-title">
+    <div class="room">
+      <div class="section-head"><h2 id="brands-title">Markat</h2></div>
+      <div class="brands">
+        <button type="button" data-brand="Hakson">HAKSON</button>
+        <button type="button" data-brand="Bosch">BOSCH</button>
+        <button type="button" data-brand="Pestan">PESTAN</button>
+        <button type="button" data-brand="Pentax">PENTAX</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="galeria" aria-labelledby="gallery-title">
+    <div class="room">
+      <div class="section-head">
+        <h2 id="gallery-title">Brenda Llaha</h2>
+        <div class="head-tools">
+          <div class="tabs tabs-inline" role="tablist" data-gallery-tabs>
+            <button type="button" role="tab" aria-selected="true" data-tab="ekspozita">Ekspozita</button>
+            <button type="button" role="tab" aria-selected="false" data-tab="magazina">Magazina</button>
+          </div>
+          <button class="round-btn" type="button" data-rail-prev="gallery-rail" aria-label="Majtas"><svg><use href="#i-left"/></svg></button>
+          <button class="round-btn" type="button" data-rail-next="gallery-rail" aria-label="Djathtas"><svg><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="rail story-rail" id="gallery-rail" data-gallery-rail></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="room">
+      <article class="cta">
+        <div class="cta-copy">
+          <p class="eyebrow">Këshillim nga Llaha</p>
+          <h2 class="cta-title">Po rinovoni<br><em>banjën?</em></h2>
+          <p>Na tregoni çfarë ju duhet dhe ju përgatisim ofertën.</p>
+          <div class="cta-actions">
+            <button class="btn btn-light" type="button" data-open-quote><svg><use href="#i-chat"/></svg>Kërko ofertë</button>
+            <a class="btn btn-ghost" href="tel:+355696260753"><svg><use href="#i-phone"/></svg>Na telefononi</a>
+          </div>
+        </div>
+        <img src="assets/llaha-showroom-01.webp" alt="Korridori i showroom-it Llaha" loading="lazy">
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="showroom">
+  <div class="room">
+    <div class="visit" id="kontakt">
+      <div class="visit-copy">
+        <p class="eyebrow">Showroom Llaha</p>
+        <h2 class="visit-title">Na vizitoni në <em>Elbasan</em></h2>
+        <p class="visit-addr">Rruga Thoma Kalefi, Elbasan 3001, Shqipëri</p>
+        <p class="visit-phones"><a href="tel:+355696260753">069 626 0753</a><span>·</span><a href="tel:+355694422921">069 442 2921</a></p>
+        <div class="visit-actions">
+          <a class="btn btn-light" href="https://maps.app.goo.gl/j5n2jG6WvGMEQSw58" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg>Merr udhëzime</a>
+          <button class="btn btn-ghost" type="button" data-copy-address><svg><use href="#i-copy"/></svg><span>Kopjo adresën</span></button>
+        </div>
+      </div>
+      <div class="visit-map">
+        <iframe title="Harta e showroom-it Llaha" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Hidrosanitare%20Llaha%2C%20Rruga%20Thoma%20Kalefi%2C%20Elbasan&amp;z=15&amp;output=embed"></iframe>
+        <a class="map-link" href="https://maps.app.goo.gl/j5n2jG6WvGMEQSw58" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Hap në Google Maps</a>
+      </div>
+    </div>
+
+    <div class="foot-cols">
+      <div class="foot-brand">
+        <img src="assets/llaha-logo-white.png" alt="Hidrosanitare Llaha" width="170" height="52" loading="lazy">
+        <a href="tel:+355696260753"><svg><use href="#i-phone"/></svg>069 626 0753</a>
+        <a href="tel:+355694422921"><svg><use href="#i-phone"/></svg>069 442 2921</a>
+        <div class="socials">
+          <a class="round-btn ghost" href="https://www.instagram.com/hidrosanitarellaha/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-insta"/></svg></a>
+          <a class="round-btn ghost" href="https://wa.me/355696260753" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+        </div>
+      </div>
+      <nav aria-label="Kategoritë në fund të faqes">
+        <h3>Kategoritë</h3>
+        <a href="#katalogu" data-filter="Hidrosanitare">Hidrosanitare</a>
+        <a href="#katalogu" data-filter="Hidraulike">Hidraulike</a>
+        <a href="#katalogu" data-filter="Ngrohje dhe ftohje">Ngrohje dhe ftohje</a>
+        <a href="#katalogu" data-filter="Të gjitha">I gjithë katalogu</a>
+      </nav>
+      <nav aria-label="Blerjet">
+        <h3>Blerjet</h3>
+        <button type="button" data-open-drawer="cart-drawer">Shporta</button>
+        <button type="button" data-open-drawer="saved-drawer">Të ruajturat</button>
+        <button type="button" data-open-quote>Kërko ofertë</button>
+        <a href="#projekte">Projekte</a>
+      </nav>
+      <nav aria-label="Rreth Llaha">
+        <h3>Rreth Llaha</h3>
+        <a href="#showroom">Showroom</a>
+        <a href="#galeria">Galeria</a>
+        <a href="https://www.instagram.com/hidrosanitarellaha/" target="_blank" rel="noopener">@hidrosanitarellaha</a>
+        <button type="button" data-open-search>Kërko</button>
+      </nav>
+    </div>
+
+    <div class="foot-bottom">
+      <p>© <span data-year>2026</span> Hidrosanitare Llaha · Elbasan</p>
+      <a class="to-top" href="#">Kthehu lart <span class="round-btn ghost"><svg><use href="#i-up"/></svg></span></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile menu -->
+<dialog class="drawer drawer-left" id="menu-drawer" aria-label="Menuja">
+  <div class="drawer-head">
+    <img src="assets/llaha-logo-color.png" alt="Hidrosanitare Llaha" width="130" height="40">
+    <button class="icon-btn" type="button" data-close aria-label="Mbyll"><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div class="drawer-body">
+    <p class="eyebrow dark">Katalogu</p>
+    <div class="menu-depts" data-menu-depts></div>
+    <a class="menu-link" href="#katalogu" data-filter="Të gjitha">Të gjitha produktet</a>
+    <a class="menu-link" href="#projekte">Projekte</a>
+    <a class="menu-link" href="#galeria">Galeria</a>
+    <a class="menu-link" href="#showroom">Showroom</a>
+    <button class="menu-link red" type="button" data-open-quote>Kërko ofertë</button>
+    <div class="menu-contact">
+      <p>Rruga Thoma Kalefi, Elbasan</p>
+      <a href="tel:+355696260753">069 626 0753</a>
+      <a href="tel:+355694422921">069 442 2921</a>
+    </div>
+  </div>
+</dialog>
+
+<!-- Cart -->
+<dialog class="drawer" id="cart-drawer" aria-label="Shporta">
+  <div class="drawer-head"><h2>Shporta</h2><button class="icon-btn" type="button" data-close aria-label="Mbyll"><svg><use href="#i-close"/></svg></button></div>
+  <div class="drawer-body" data-cart-body></div>
+  <div class="drawer-foot" data-cart-foot>
+    <div class="sum"><span>Vlera orientuese</span><b data-cart-total>—</b></div>
+    <p class="fine">Llaha ju kontakton për çmimin përfundimtar, disponueshmërinë dhe transportin.</p>
+    <button class="btn btn-dark wide" type="button" data-open-quote><svg><use href="#i-wa"/></svg>Dërgo porosinë</button>
+  </div>
+</dialog>
+
+<!-- Saved -->
+<dialog class="drawer" id="saved-drawer" aria-label="Të ruajturat">
+  <div class="drawer-head"><h2>Të ruajturat</h2><button class="icon-btn" type="button" data-close aria-label="Mbyll"><svg><use href="#i-close"/></svg></button></div>
+  <div class="drawer-body" data-saved-body></div>
+</dialog>
+
+<!-- Search -->
+<dialog class="search-dialog" id="search-dialog" aria-label="Kërko">
+  <div class="search-box">
+    <svg><use href="#i-search"/></svg>
+    <input type="search" placeholder="Kërko produkt, kategori ose markë" data-search-input aria-label="Kërko">
+    <button class="icon-btn" type="button" data-close aria-label="Mbyll"><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div class="search-chips" data-search-chips></div>
+  <div class="search-results" data-search-results></div>
+</dialog>
+
+<!-- Quick view -->
+<dialog class="modal quick" id="product-dialog" aria-label="Produkti">
+  <button class="icon-btn modal-close" type="button" data-close aria-label="Mbyll"><svg><use href="#i-close"/></svg></button>
+  <div class="quick-body" data-quick-body></div>
+</dialog>
+
+<!-- Quote -->
+<dialog class="modal quote" id="quote-dialog" aria-labelledby="quote-title">
+  <button class="icon-btn modal-close" type="button" data-close aria-label="Mbyll"><svg><use href="#i-close"/></svg></button>
+  <form method="dialog" data-quote-form>
+    <p class="eyebrow dark">Kërko ofertë</p>
+    <h2 id="quote-title" class="modal-title">Çfarë ju <em>duhet?</em></h2>
+    <p class="fine">Mesazhi hapet në WhatsApp, gati për t'u dërguar te Llaha.</p>
+    <label>Emri<input name="name" autocomplete="name" required maxlength="80"></label>
+    <label>Telefoni<input name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="06X XXX XXXX"></label>
+    <label>Qyteti<input name="city" autocomplete="address-level2" maxlength="60" placeholder="Elbasan"></label>
+    <div class="quote-items" data-quote-items></div>
+    <label>Shënime<textarea name="note" rows="3" maxlength="800" placeholder="P.sh. përmasat e banjës, sasitë ose afati"></textarea></label>
+    <div class="quote-actions">
+      <button class="btn btn-dark" type="submit" value="send"><svg><use href="#i-wa"/></svg>Dërgo në WhatsApp</button>
+      <a class="btn btn-outline" href="tel:+355696260753"><svg><use href="#i-phone"/></svg>069 626 0753</a>
+    </div>
+  </form>
+</dialog>
+
+<!-- Lightbox -->
+<dialog class="lightbox" id="lightbox" aria-label="Fotot">
+  <button class="icon-btn modal-close light" type="button" data-close aria-label="Mbyll"><svg><use href="#i-close"/></svg></button>
+  <figure><img data-lb-img src="" alt=""><figcaption data-lb-cap></figcaption></figure>
+  <button class="round-btn glass lb-prev" type="button" data-lb-prev aria-label="E mëparshmja"><svg><use href="#i-left"/></svg></button>
+  <button class="round-btn glass lb-next" type="button" data-lb-next aria-label="Tjetra"><svg><use href="#i-right"/></svg></button>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
 </body>
 </html>

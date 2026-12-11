@@ -1,4 +1,4 @@
-const sections = ['Lavamanë', 'Rubineta', 'Dushe', 'Kabina dushi', 'Aksesorë banje', 'WC dhe bide'];
+const sections = ['Lavamanë', 'Rubineta', 'Dushe', 'Kabina dushi', 'Aksesorë banje', 'WC dhe bide', 'Pompa uji', 'Depozita', 'Tuba dhe rakorderi', 'Klimatizim', 'Bojlerë'];
 const cookieName = '__Host-llaha_admin';
 const sessionSeconds = 28800;
 const escape = value => String(value).replace(/[&<>"']/g, char => ({
