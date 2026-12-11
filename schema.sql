@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS products (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  family TEXT NOT NULL,
+  name TEXT NOT NULL,
+  description TEXT NOT NULL,
+  usage TEXT NOT NULL,
+  price INTEGER NOT NULL CHECK (price >= 0)
+);
+CREATE TABLE IF NOT EXISTS admin_sessions (
+  token TEXT PRIMARY KEY,
+  expires INTEGER NOT NULL
+);

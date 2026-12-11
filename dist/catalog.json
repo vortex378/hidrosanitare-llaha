@@ -1,0 +1,110 @@
+[
+  {
+    "id": "basin-1",
+    "family": "Lavamanë",
+    "name": "Lavamanë mbi banak",
+    "description": "Lavaman i bardhë mbi banak me rubineta kromi në ekspozitë",
+    "photo": "assets/showroom-detail-01.webp",
+    "price": 6500,
+    "demo": true
+  },
+  {
+    "id": "basin-2",
+    "family": "Lavamanë",
+    "name": "Lavamanë dekorativë",
+    "description": "Lavamanë dekorativë në ngjyrë bakri, argjendi dhe ari",
+    "photo": "assets/showroom-detail-02.webp",
+    "price": 8900,
+    "demo": true
+  },
+  {
+    "id": "faucet-1",
+    "family": "Rubineta",
+    "name": "Rubinet me dorezë të hapur",
+    "description": "Rubinet kromi me dorezë ovale të hapur mbi lavaman",
+    "photo": "assets/showroom-faucet-01.webp",
+    "price": 3200,
+    "demo": true
+  },
+  {
+    "id": "faucet-2",
+    "family": "Rubineta",
+    "name": "Rubinet për bide",
+    "description": "Rubinet kromi me grykë të shkurtër dhe dorezë të hapur",
+    "photo": "assets/showroom-faucet-02.webp",
+    "price": 4500,
+    "demo": true
+  },
+  {
+    "id": "shower-1",
+    "family": "Dushe",
+    "name": "Dushe muri",
+    "description": "Koka dushi të formave të ndryshme dhe komandues të montuar në mur",
+    "photo": "assets/showroom-detail-06.webp",
+    "price": 7900,
+    "demo": true
+  },
+  {
+    "id": "shower-2",
+    "family": "Dushe",
+    "name": "Koka dushi të rrumbullakëta",
+    "description": "Dy koka dushi të rrumbullakëta në të zezë dhe ngjyrë ari",
+    "photo": "assets/showroom-detail-07.webp",
+    "price": 11500,
+    "demo": true
+  },
+  {
+    "id": "cabin-1",
+    "family": "Kabina dushi",
+    "name": "Kabinë me profile të zeza",
+    "description": "Kabinë dushi prej xhami me profile dhe doreza të zeza",
+    "photo": "assets/showroom-cabin-01.webp",
+    "price": 18900,
+    "demo": true
+  },
+  {
+    "id": "cabin-2",
+    "family": "Kabina dushi",
+    "name": "Kabinë me xham mat",
+    "description": "Kabinë dushi e rrumbullakosur me xham mat dhe doreza kromi",
+    "photo": "assets/showroom-cabin-02.webp",
+    "price": 24500,
+    "demo": true
+  },
+  {
+    "id": "accessory-1",
+    "family": "Aksesorë banje",
+    "name": "Set me finiturë mat",
+    "description": "Set muri me mbajtëse peshqiri, sapuni, gote dhe letre higjienike",
+    "photo": "assets/showroom-accessory-01.webp",
+    "price": 1400,
+    "demo": true
+  },
+  {
+    "id": "accessory-2",
+    "family": "Aksesorë banje",
+    "name": "Set aksesorësh të zinj",
+    "description": "Mbajtëse peshqirësh, varëse dhe shportë të zeza për banjë",
+    "photo": "assets/showroom-accessory-02.webp",
+    "price": 2300,
+    "demo": true
+  },
+  {
+    "id": "sanitary-1",
+    "family": "WC dhe bide",
+    "name": "WC dhe bide në ekspozitë",
+    "description": "Rresht WC-sh dhe bidesh të varura nën panele shkarkimi",
+    "photo": "assets/showroom-sanitary-01.webp",
+    "price": 10900,
+    "demo": true
+  },
+  {
+    "id": "sanitary-2",
+    "family": "WC dhe bide",
+    "name": "Set me forma këndore",
+    "description": "WC dhe bide të bardha me forma këndore në mur të errët",
+    "photo": "assets/showroom-sanitary-02.webp",
+    "price": 14900,
+    "demo": true
+  }
+]

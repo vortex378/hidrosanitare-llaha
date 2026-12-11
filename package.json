@@ -1,0 +1,13 @@
+{
+  "name": "hidrosanitare-llaha",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Llaha showroom, catalogue and administrator panel for a self-hosted Node.js server",
+  "type": "module",
+  "engines": { "node": ">=24 <25" },
+  "scripts": {
+    "start": "node --env-file=.env server.mjs",
+    "check": "node --check server.mjs && node --check worker.mjs && node --check dist/app.js && node --check dist/experience.js && node --check dist/admin-photo.js",
+    "test": "node --test test/server.test.mjs"
+  }
+}

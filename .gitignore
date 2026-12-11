@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+data/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+node_modules/
+.wrangler/
+.sites-runtime/
+.openai/
+wrangler.jsonc
+*.zip
+*.tar.gz
+*.log
+.DS_Store
